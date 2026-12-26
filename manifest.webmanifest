@@ -1,0 +1,33 @@
+{
+  "name": "نبض السوق — محلّل الأسهم السعودية والأمريكية",
+  "short_name": "نبض السوق",
+  "description": "تحليل فني للأسهم السعودية والأمريكية مع توصيات شراء وبيع واحتمالية الربح وأسعار الشراء والبيع المقترحة.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#05080f",
+  "theme_color": "#05080f",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
