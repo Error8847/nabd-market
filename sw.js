@@ -1,5 +1,5 @@
 /* نبض السوق — عامل خدمة (Service Worker) للعمل دون اتصال على الويب والجوال */
-const CACHE = "nabd-al-market-v1";
+const CACHE = "nabd-al-market-v2";
 
 const CORE = [
   "./",
